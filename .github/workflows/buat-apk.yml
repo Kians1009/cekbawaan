@@ -46,6 +46,13 @@ jobs:
           wget "$BASIS/pyside6/pyside6-$AKHIRAN"
           wget "$BASIS/shiboken6/shiboken6-$AKHIRAN"
 
+      - name: Tambahkan database SQLite
+        run: |
+          F="$pythonLocation/lib/python3.11/site-packages/PySide6/scripts/deploy_lib/android/buildozer.py"
+          sed -i -E "/requirements/ s/([\"'])python3/\1sqlite3,python3/" "$F"
+          grep -n "requirements" "$F"
+          grep -q "sqlite3,python3" "$F"
+
       - name: Buat APK
         working-directory: app
         run: |
