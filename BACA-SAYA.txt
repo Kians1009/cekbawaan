@@ -1,0 +1,18 @@
+CARA MEMBUAT APK CEKBAWAAN (lewat GitHub, tanpa memasang apa pun di laptop)
+
+1. Ekstrak file ZIP ini.
+2. Buat akun / masuk ke github.com, lalu buat repository baru (New repository), nama: cekbawaan.
+3. Di halaman repository, klik "uploading an existing file".
+4. Seret folder "app" dan folder ".github" ke halaman itu, lalu klik "Commit changes".
+5. Buka tab "Actions" > "Buat APK" > "Run workflow".
+   Jika "Buat APK" tidak muncul: Add file > Create new file, beri nama
+   .github/workflows/buat-apk.yml , tempel isi file buat-apk.yml, lalu Commit.
+6. Tunggu sampai selesai.
+   - Centang hijau: buka hasilnya, unduh "CekBawaan-APK" di bagian Artifacts, ekstrak.
+   - Silang merah: unduh "catatan-error" atau screenshot bagian yang merah, kirim ke Claude.
+7. Kirim file .apk ke HP, buka, izinkan "Instal aplikasi tidak dikenal", lalu Instal.
+
+CATATAN
+- APK ini untuk HP Android 64-bit (arm64).
+- Data di cekbawaan.db laptop tidak ikut; aplikasi di HP mulai dengan data awal.
+- Pengingat hanya berbunyi selama aplikasi terbuka di layar.
