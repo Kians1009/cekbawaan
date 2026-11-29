@@ -50,6 +50,7 @@ jobs:
         working-directory: app
         run: |
           set -o pipefail
+          pip install -r "$pythonLocation/lib/python3.11/site-packages/PySide6/scripts/requirements-android.txt"
           AKHIRAN="$VERSI-$VERSI-cp311-cp311-android_aarch64.whl"
           pyside6-android-deploy --name CekBawaan \
             --wheel-pyside "$HOME/wheels/pyside6-$AKHIRAN" \
